@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Iraj Dehghan-Hamani — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0F1F38;
+    --navy-light: #1A3055;
+    --teal: #2DBDAD;
+    --teal-dim: #1a9e8f;
+    --warm-white: #F8F6F1;
+    --mid-gray: #8A9BB0;
+    --text-on-navy: #C8D8EC;
+    --text-dark: #1a2535;
+    --serif: 'EB Garamond', Georgia, serif;
+    --sans: 'Inter', system-ui, sans-serif;
+  }
+
+  html, body {
+    background: #d8d8d8;
+    font-family: var(--sans);
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .page {
+    width: 794px;
+    min-height: 1123px;
+    margin: 32px auto;
+    display: flex;
+    background: white;
+    box-shadow: 0 6px 48px rgba(0,0,0,0.22);
+  }
+
+  /* ===== SIDEBAR ===== */
+  .sidebar {
+    width: 228px;
+    min-width: 228px;
+    background: var(--navy);
+    padding: 36px 24px 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .profile-block {
+    border-bottom: 1px solid rgba(45,189,173,0.3);
+    padding-bottom: 22px;
+  }
+
+  .initials-circle {
+    width: 54px; height: 54px; border-radius: 50%;
+    background: var(--teal);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif); font-size: 18px;
+    color: var(--navy); font-weight: 600;
+    margin-bottom: 14px;
+  }
+
+  .name-main {
+    font-family: var(--serif);
+    font-size: 16.5px; font-weight: 600;
+    color: #ffffff; line-height: 1.3;
+    letter-spacing: 0.02em;
+  }
+
+  .name-sub {
+    font-family: var(--sans);
+    font-size: 9px; font-weight: 400;
+    color: var(--teal);
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-top: 5px;
+  }
+
+  .sb-section { display: flex; flex-direction: column; gap: 9px; }
+
+  .sb-heading {
+    font-family: var(--sans);
+    font-size: 8px; font-weight: 600;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--teal); margin-bottom: 2px;
+  }
+
+  .sb-item {
+    display: flex; align-items: flex-start;
+    gap: 8px; font-size: 10.5px;
+    color: var(--text-on-navy); line-height: 1.5;
+  }
+
+  .sb-dot {
+    width: 5px; min-width: 5px; height: 5px;
+    border-radius: 50%; background: var(--teal);
+    margin-top: 5px; opacity: 0.7;
+  }
+
+  .sb-contact-item {
+    display: flex; align-items: center;
+    gap: 8px; font-size: 10px;
+    color: var(--text-on-navy); line-height: 1.7;
+  }
+
+  .sb-icon {
+    font-size: 12px; color: var(--teal);
+    min-width: 14px; opacity: 0.9;
+  }
+
+  .award-item {
+    border-left: 2px solid rgba(45,189,173,0.25);
+    padding-left: 10px; margin-top: 2px;
+  }
+
+  .award-name { font-size: 10px; color: #ffffff; line-height: 1.45; }
+  .award-meta { font-size: 9px; color: var(--mid-gray); margin-top: 1px; }
+
+  /* ===== MAIN ===== */
+  .main {
+    flex: 1; background: var(--warm-white);
+    padding: 36px 32px 36px;
+    display: flex; flex-direction: column; gap: 20px;
+  }
+
+  .main-header { border-bottom: 2px solid var(--navy); padding-bottom: 14px; }
+
+  .main-name {
+    font-family: var(--serif);
+    font-size: 28px; font-weight: 400;
+    color: var(--navy); line-height: 1.15;
+    letter-spacing: -0.01em;
+  }
+
+  .main-title {
+    font-family: var(--sans); font-size: 10.5px;
+    font-weight: 400; color: var(--mid-gray);
+    letter-spacing: 0.08em; text-transform: uppercase;
+    margin-top: 5px;
+  }
+
+  .teal-bar {
+    width: 40px; height: 3px;
+    background: var(--teal); margin-top: 10px;
+    border-radius: 2px;
+  }
+
+  .section { display: flex; flex-direction: column; gap: 10px; }
+
+  .section-heading {
+    font-family: var(--sans); font-size: 8px;
+    font-weight: 600; letter-spacing: 0.18em;
+    text-transform: uppercase; color: var(--navy);
+    border-bottom: 1px solid rgba(15,31,56,0.15);
+    padding-bottom: 5px;
+  }
+
+  .entry { display: flex; flex-direction: column; gap: 3px; }
+
+  .entry-header {
+    display: flex; justify-content: space-between;
+    align-items: flex-start; gap: 8px;
+  }
+
+  .entry-title {
+    font-family: var(--serif); font-size: 13px;
+    font-weight: 600; color: var(--text-dark);
+    line-height: 1.3; flex: 1;
+  }
+
+  .entry-year {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 500; color: var(--teal-dim);
+    white-space: nowrap; margin-top: 1px;
+  }
+
+  .entry-sub {
+    font-family: var(--sans); font-size: 10px;
+    font-weight: 500; color: var(--mid-gray);
+  }
+
+  .entry-detail {
+    font-family: var(--sans); font-size: 9.5px;
+    color: #5a6778; line-height: 1.55;
+  }
+
+  .pub-item {
+    display: flex; gap: 10px; align-items: flex-start;
+    padding: 8px 10px; background: white;
+    border-radius: 4px; border-left: 3px solid var(--teal);
+  }
+
+  .pub-num {
+    font-family: var(--sans); font-size: 9px;
+    font-weight: 600; color: var(--teal);
+    min-width: 16px; margin-top: 2px;
+  }
+
+  .pub-text {
+    font-family: var(--sans); font-size: 9.5px;
+    color: #3a4a5c; line-height: 1.6;
+  }
+
+  .pub-text em { font-style: italic; color: #5a6778; }
+
+  .pub-award {
+    display: inline-block;
+    background: rgba(45,189,173,0.12);
+    color: var(--teal-dim); font-size: 8px;
+    font-weight: 600; letter-spacing: 0.06em;
+    padding: 2px 6px; border-radius: 3px;
+    margin-left: 4px; vertical-align: middle;
+  }
+
+  .conf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+
+  .conf-item {
+    background: white; border-radius: 4px;
+    padding: 7px 9px;
+    border: 0.5px solid rgba(15,31,56,0.1);
+  }
+
+  .conf-venue {
+    font-size: 9px; font-weight: 600;
+    color: var(--teal-dim); letter-spacing: 0.04em;
+  }
+
+  .conf-title { font-size: 9px; color: #3a4a5c; line-height: 1.5; margin-top: 2px; }
+
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+  .divider { height: 1px; background: rgba(15,31,56,0.1); }
+
+  .footnote {
+    font-size: 8.5px; color: var(--mid-gray);
+    text-align: center; margin-top: 2px;
+    font-family: var(--sans); line-height: 1.6;
+  }
+
+  /* Print styles */
+  @media print {
+    html, body { background: white; }
+    .page { margin: 0; box-shadow: none; width: 100%; }
+    @page { margin: 0; size: A4; }
+  }
+
+  /* Responsive for mobile viewing */
+  @media (max-width: 840px) {
+    body { background: white; }
+    .page {
+      width: 100%; min-height: auto;
+      flex-direction: column; margin: 0;
+      box-shadow: none;
+    }
+    .sidebar { width: 100%; min-width: unset; }
+    .main { padding: 24px 20px; }
+    .conf-grid { grid-template-columns: 1fr; }
+    .two-col { grid-template-columns: 1fr; }
+    .main-name { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ===== SIDEBAR ===== -->
+  <div class="sidebar">
+
+    <div class="profile-block">
+      <div class="initials-circle">IDH</div>
+      <div class="name-main">Iraj Dehghan&#8209;Hamani</div>
+      <div class="name-sub">PhD Candidate &middot; UBC</div>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-heading">Contact</div>
+      <div class="sb-contact-item">
+        <span class="sb-icon">&#9993;</span>
+        Irajdh@mech.ubc.ca
+      </div>
+      <div class="sb-contact-item">
+        <span class="sb-icon">&#9993;</span>
+        idh@icord.org
+      </div>
+      <div class="sb-contact-item">
+        <span class="sb-icon">&#9743;</span>
+        (+1) 236 558 5553
+      </div>
+      <div class="sb-contact-item">
+        <span class="sb-icon">&#9679;</span>
+        Vancouver, Canada
+      </div>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-heading">Research Focus</div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Skeletal Muscle Mechanics</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Multiscale Biomechanics</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Spine &amp; Paraspinal Muscle</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Finite Element Modeling</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Continuum Mechanics</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>MRI-Compatible Testing</span></div>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-heading">Technical Skills</div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Tensile &amp; Mechanical Testing</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Histology &amp; H&amp;E Staining</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>FEBio / ABAQUS FEA</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>MRI Acquisition &amp; Segmentation</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Python &middot; MATLAB</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Ex Vivo Tissue Preparation</span></div>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-heading">Select Awards</div>
+
+      <div class="award-item">
+        <div class="award-name">UBC 4-Year Fellowship</div>
+        <div class="award-meta">$72,800 &middot; 2019</div>
+      </div>
+      <div class="award-item">
+        <div class="award-name">President's Academic Excellence Initiative PhD Award</div>
+        <div class="award-meta">$4,701 &middot; 2020&ndash;2023</div>
+      </div>
+      <div class="award-item">
+        <div class="award-name">ICORD International Exchange Award</div>
+        <div class="award-meta">$7,350 &middot; 2024</div>
+      </div>
+      <div class="award-item">
+        <div class="award-name">Mitacs Global Research Award</div>
+        <div class="award-meta">$6,000 &middot; 2024</div>
+      </div>
+      <div class="award-item">
+        <div class="award-name">ESB Travel Award</div>
+        <div class="award-meta">&euro;400 &middot; 2025</div>
+      </div>
+      <div class="award-item">
+        <div class="award-name">Eur. Spine J. GRAMMER Award</div>
+        <div class="award-meta">Winner &middot; 2022</div>
+      </div>
+    </div>
+
+    <div class="sb-section">
+      <div class="sb-heading">Review Service</div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Journal of Biomechanics</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>European Spine Journal</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Scientific Reports</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Int. J. Numerical Methods in Biomed. Eng.</span></div>
+      <div class="sb-item"><div class="sb-dot"></div><span>Comp. Methods in Biomed. Eng.</span></div>
+    </div>
+
+  </div>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <div class="main">
+
+    <div class="main-header">
+      <div class="main-name">Iraj Dehghan-Hamani</div>
+      <div class="main-title">PhD Candidate &middot; Mechanical Engineering &middot; University of British Columbia</div>
+      <div class="teal-bar"></div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <div class="section-heading">Education</div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">PhD in Mechanical Engineering</div>
+          <div class="entry-year">2019&ndash;present</div>
+        </div>
+        <div class="entry-sub">University of British Columbia, Vancouver &middot; Supervisor: Dr. Thomas Oxland</div>
+        <div class="entry-detail">Thesis: <em>Multiscale Passive Mechanical Characterization of Skeletal Muscle</em> &middot; GPA 91/100</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">MSc in Mechanical Engineering (Applied Design &ndash; Biomechanics)</div>
+          <div class="entry-year">2015&ndash;2017</div>
+        </div>
+        <div class="entry-sub">Sharif University of Technology, Tehran &middot; Supervisor: Dr. Navid Arjmand</div>
+        <div class="entry-detail">Thesis: <em>Estimation of spinal loads via imaging kinematics-based FE model</em> &middot; GPA 19.31/20 &middot; <strong>Ranked 1st in department</strong></div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <div class="entry-title">BSc in Mechanical Engineering</div>
+          <div class="entry-year">2011&ndash;2015</div>
+        </div>
+        <div class="entry-sub">Isfahan University of Technology &middot; Supervisor: Dr. Reza Tikani</div>
+        <div class="entry-detail">Thesis: <em>Piezoelectric energy harvesting from a simply supported beam with moving mass</em> &middot; GPA 19.19/20 &middot; <strong>Ranked 1st in university</strong></div>
+      </div>
+    </div>
+
+    <!-- JOURNAL PUBLICATIONS -->
+    <div class="section">
+      <div class="section-heading">Journal Publications</div>
+
+      <div class="pub-item">
+        <div class="pub-num">1</div>
+        <div class="pub-text"><strong>Dehghan-Hamani I</strong>, Brown SHM, Oxland TR. Effect of glycerinated storage solution on passive elastic modulus of fiber, fiber bundle, and whole muscle. <em>Scientific Reports</em>, 2025.</div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-num">2</div>
+        <div class="pub-text"><strong>Dehghan-Hamani I</strong>, Burden A, Honda Y, Brown SHM, Oxland TR. Evaluation of testing solution and storage for measuring passive elastic modulus of rat tibialis anterior whole muscle. <em>J Mechanical Behavior of Biomedical Materials</em>, 2025.</div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-num">3</div>
+        <div class="pub-text">Noonan AM, Malakoutian M, <strong>Dehghan-Hamani I</strong>, et al. Paraspinal muscle fiber structural and contractile characteristics in patients with spinal degeneration and deformity. <em>European Spine Journal</em>, 2024.</div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-num">4</div>
+        <div class="pub-text">Malakoutian M, Noonan AM, <strong>Dehghan-Hamani I</strong>, et al. Dysfunctional paraspinal muscles in adult spinal deformity lead to increased spinal loading. <em>Eur Spine J</em> 31:2383&ndash;2398, 2022. <span class="pub-award">GRAMMER Award</span></div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-num">5</div>
+        <div class="pub-text">Malakoutian M, Theret M, Yamamoto S, <strong>Dehghan-Hamani I</strong>, et al. Larger muscle fibers and fiber bundles manifest smaller elastic modulus in paraspinal muscles of rats and humans. <em>Scientific Reports</em>, 2021.</div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-num">6</div>
+        <div class="pub-text"><strong>Dehghan-Hamani I</strong>, Arjmand N, Shirazi-Adl A. Subject-specific loads on the lumbar spine in FE models scaled geometrically and kinematics-driven by radiography images. <em>Int J Numerical Methods in Biomedical Engineering</em>, 2019.</div>
+      </div>
+
+      <div class="pub-item">
+        <div class="pub-num">7</div>
+        <div class="pub-text"><strong>Dehghan-Hamani I</strong>, Tikani R, Assadi H, Ziaei-Rad S. Energy harvesting from moving harmonic and moving continuous mass traversing on a simply supported beam. <em>Journal of Measurement</em>, 2020.</div>
+      </div>
+
+    </div>
+
+    <!-- CONFERENCES -->
+    <div class="section">
+      <div class="section-heading">Selected Conference Presentations</div>
+      <div class="conf-grid">
+        <div class="conf-item">
+          <div class="conf-venue">ESB 2025 &middot; Zurich, Switzerland</div>
+          <div class="conf-title">Effect of glycerinated storage solution on elastic modulus across fiber, bundle, and whole muscle scales</div>
+        </div>
+        <div class="conf-item">
+          <div class="conf-venue">ISSLS 2024 &middot; Milan, Italy</div>
+          <div class="conf-title">Predicting passive stiffness of human paraspinal muscles from fiber bundle CSA and fiber number</div>
+        </div>
+        <div class="conf-item">
+          <div class="conf-venue">ORS 2024 &middot; Long Beach, USA</div>
+          <div class="conf-title">Mechanical properties of muscle fibers and fiber bundles: implications for passive load measurement</div>
+        </div>
+        <div class="conf-item">
+          <div class="conf-venue">ORS 2024 &middot; Long Beach, USA</div>
+          <div class="conf-title">Effect of physiological relaxing and storage solutions on whole muscle mechanical properties</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="section">
+      <div class="section-heading">Research &amp; Teaching Experience</div>
+      <div class="two-col">
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title" style="font-size:11.5px;">Research Assistant</div>
+            <div class="entry-year">2019&ndash;present</div>
+          </div>
+          <div class="entry-sub">Orthopedic &amp; Injury Biomechanics Group / ICORD, UBC</div>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title" style="font-size:11.5px;">Teaching Assistant</div>
+            <div class="entry-year">2020&ndash;present</div>
+          </div>
+          <div class="entry-sub">Mechanical Engineering Dept., UBC</div>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title" style="font-size:11.5px;">Research Assistant &amp; TA</div>
+            <div class="entry-year">2016&ndash;2019</div>
+          </div>
+          <div class="entry-sub">Sharif University of Technology, Tehran</div>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title" style="font-size:11.5px;">Research Engineer</div>
+            <div class="entry-year">2016&ndash;2017</div>
+          </div>
+          <div class="entry-sub">Nakh Jarahan Pars Co., Tehran</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LEADERSHIP -->
+    <div class="section">
+      <div class="section-heading">Leadership</div>
+      <div class="two-col">
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title" style="font-size:11.5px;">President (two terms)</div>
+            <div class="entry-year">2021&ndash;22, 2023&ndash;24</div>
+          </div>
+          <div class="entry-sub">Karvan &mdash; Iranian Canadian Student Club, UBC</div>
+          <div class="entry-detail">Led club operations, events, and community initiatives for the Iranian student community at UBC.</div>
+        </div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title" style="font-size:11.5px;">Treasurer</div>
+            <div class="entry-year">2020&ndash;2021</div>
+          </div>
+          <div class="entry-sub">Karvan &mdash; Iranian Canadian Student Club, UBC</div>
+          <div class="entry-detail">Managed club finances and budget planning prior to assuming the presidency.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="footnote">
+      <strong>Patents:</strong> &ldquo;Winding Mechanism for Surgical Sutures by Using Vacuum and Guiding Pins&rdquo; (No. 93669, Iran IPO, 2017) &nbsp;&middot;&nbsp; &ldquo;Bridge Vibration Simulator Device with Energy Harvesting&rdquo; (No. 87813, Iran IPO, 2015)
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
